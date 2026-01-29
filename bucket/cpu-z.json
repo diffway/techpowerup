@@ -1,0 +1,26 @@
+{
+    "version": "2.18",
+    "description": "Lightweight system utility designed to provide vital information about the processor installed in a computer.",
+    "homepage": "http://www.cpuid.com/softwares/cpu-z.html",
+    "license": "Freeware",
+    "url": "http://us2-dl.techpowerup.com/files/cpu-z.2.18-en.exe#/CPU-Z.exe",
+    "hash": "9fec610e6ea575101ffd12291bca3f6364906ca4773096fd0c6802e2a5fedac0",
+    "bin": "cpu-z.exe",
+    "shortcuts": [
+        [
+            "CPU-Z.exe",
+            "CPU-Z"
+        ]
+    ],
+    "checkver": {
+        "url": "https://www.techpowerup.com/download/cpu-z/",
+        "regex": "TechPowerUp cpu-z v([\\d.]+)"
+    },
+    "autoupdate": {
+        "url": "http://us2-dl.techpowerup.com/files/cpu-z.$version.exe#/cpu-z.exe",
+        "hash": {
+            "url": "https://www.techpowerup.com/download/gpu-z/",
+            "regex": "(?sm)$basename.+?$sha256"
+        }
+    }
+}
